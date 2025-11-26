@@ -73,7 +73,7 @@
 
     ![img](screens/pv.png)
 
-    ![img](screens/postgress.png)
+    ![img](screens/postgres.png)
 
 - **8.Запустить приложение, описанное в манифесте.**
 
